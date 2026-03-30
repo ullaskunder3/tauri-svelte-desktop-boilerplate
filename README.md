@@ -1,18 +1,47 @@
-# 🪶 SwidoMark
+# Tauri + Svelte Window Boilerplate
 
-A minimal SvelteKit live Markdown editor preview
+A minimal boilerplate for building desktop applications using Tauri and Svelte with a custom window and titlebar.
 
-## 🛠️ Features
+[![Youtube demo](https://img.youtube.com/vi/VSiJtDuYc8I/0.jpg)](https://youtu.be/VSiJtDuYc8I)
 
-- Live Markdown Editing DONE
-- GitHub Flavored Markdown (GFM) NOT WOKRING
-- Clipboard support DONE
-- local stoarge
-- keyboard shortcut
-- make it semi transparent
-- light/dark mode
-- Save to local [DO I NEED IT I DONT KNOW]
+## ✨ Features
 
+- Custom window (no default OS titlebar)
+- Svelte frontend
+- Rust backend (Tauri)
+- Clean and minimal setup
+- Ready-to-use structure
 
-https://github.com/user-attachments/assets/aefc1dc4-5a74-4c73-b370-c14b9ebdfbcb
+## 📁 Project Structure
 
+- `src/` — Svelte frontend
+- `src-tauri/` — Rust backend (Tauri)
+
+## 🚀 Getting Started
+
+```bash
+pnpm install
+pnpm tauri dev
+```
+
+## 📦 Build
+
+```bash
+pnpm tauri build
+```
+
+## 🎯 Use Cases
+
+- Desktop apps
+- Custom UI shells
+- Tauri experiments
+- Boilerplate for new projects
+
+## 🧠 Why this exists
+
+Setting up Tauri + Svelte with a custom window can be repetitive.
+This repo gives you a clean starting point.
+
+## 📄 License
+
+MIT
